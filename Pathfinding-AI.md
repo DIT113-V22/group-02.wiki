@@ -1,1 +1,0 @@
-Core of the project. Given a certain area, the AI will use the cars sensors to detect occupied/unoccupied spots and paths the car should drive on.
