@@ -1,1 +1,0 @@
-part of the 2-tier system. Connects with the steering and the AI for manual and automatic maneuvering
