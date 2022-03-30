@@ -1,1 +1,0 @@
-Mod the SMCE emulator and adapt the terrain to create a parking lot.
