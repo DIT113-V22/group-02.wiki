@@ -11,3 +11,4 @@ As a driver, I want my car to have a functionality to regulate/increase to a par
 As a driver, I want my car to be able to stop upon sensing an obstacle at its front & back, so that I can avoid collisions.
 
 As a driver, I want the car in the emulator to be remodeled, so that it more closely aligns with normal car dimensions and therfore has a maneuverability more similar to normal cars
+
