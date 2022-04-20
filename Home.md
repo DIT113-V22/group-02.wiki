@@ -29,6 +29,8 @@ Some rules regarding on how to use work on issues.
 * should move the issue to "to be verifed" in the "Projects" tab
 * should make sure the pull request is connected to the correct milestone in the "Milestone" tab
 * should add at least one person from the team as a reviewer to the "Reviewers" tab
+* move the issue on the kanban board to "To be verified"
+4. if the pull request gets accepted, the reviewer should merge the branch and move the issue on the kanban board to "Done"
 
 ## The seven rules of a great Git commit message
 
