@@ -20,8 +20,9 @@ Pocket Parking will use the cars sensors to detect collisions, detect occupied/u
 ## Github issue workflow
 Some rules regarding on how to use work on issues.
 
-1. go to an issue and create a new branch trying to solve said issue
-2. every commit made to the new branch should mention the issues ID (#XX)
+1. go to the issues page, click on "Create a new branch for this issue or link a pull request." and create a new branch
+an issue and create a new branch trying to solve said issue
+2. every commit made to the new branch should mention the issues ID (#XX) and follow the The seven rules of a great Git commit message
 3. after an issue has been solved, merge the new branch with master. The pull request should: 
    have the issue ID in the title 
    close the issue by selecting the issue in the "Development" tab
@@ -29,3 +30,19 @@ Some rules regarding on how to use work on issues.
    should move the issue to "to be verifed" in the "Projects" tab
    should make sure the pull request is connected to the correct milestone in the "Milestone" tab
    should add at least one person from the team as a reviewer to the "Reviewers" tab
+
+## The seven rules of a great Git commit message
+
+Separate subject from body with a blank line https://cbea.ms/git-commit/#separate
+
+Limit the subject line to 50 characters https://cbea.ms/git-commit/#limit-50
+
+Capitalize the subject line https://cbea.ms/git-commit/#capitalize
+
+Do not end the subject line with a period https://cbea.ms/git-commit/#end
+
+Use the imperative mood in the subject line https://cbea.ms/git-commit/#imperative
+
+Wrap the body at 72 characters https://cbea.ms/git-commit/#wrap-72
+
+Use the body to explain what and why vs. how https://cbea.ms/git-commit/#why-not-how 
