@@ -17,7 +17,7 @@ Pocket Parking will use the cars sensors to detect collisions, detect occupied/u
 [Android Application](https://github.com/DIT113-V22/group-02/wiki/3.-Android-Application)  
 [Advanced Parking Algorithms](https://github.com/DIT113-V22/group-02/wiki/4.-Advanced-Parking-Algorithms)  
 
-**Github issue workflow**
+## Github issue workflow
 Some rules regarding on how to use work on issues.
 
 1. go to an issue and create a new branch trying to solve said issue
