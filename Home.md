@@ -23,12 +23,12 @@ Some rules regarding on how to use work on issues.
 1. go to the issues page, click on "Create a new branch for this issue or link a pull request." which creates a branch meant for just that issue
 2. every commit made to the new branch should mention the issues ID (#XX) and follow the The seven rules of a great Git commit message
 3. after an issue has been solved, merge the new branch with master. The pull request should: 
-> have the issue ID in the title
-> close the issue by selecting the issue in the "Development" tab
-> should reference the current sprint in the "Labels" tab
-> should move the issue to "to be verifed" in the "Projects" tab
-> should make sure the pull request is connected to the correct milestone in the "Milestone" tab
-> should add at least one person from the team as a reviewer to the "Reviewers" tab
+* have the issue ID in the title
+* close the issue by selecting the issue in the "Development" tab
+* should reference the current sprint in the "Labels" tab
+* should move the issue to "to be verifed" in the "Projects" tab
+* should make sure the pull request is connected to the correct milestone in the "Milestone" tab
+* should add at least one person from the team as a reviewer to the "Reviewers" tab
 
 ## The seven rules of a great Git commit message
 
