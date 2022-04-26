@@ -21,7 +21,7 @@ Pocket Parking will use the cars sensors to detect collisions, detect occupied/u
 Some rules regarding on how to use work on issues.
 
 1. go to the issues page, click on "Create a new branch for this issue or link a pull request." which creates a branch meant for just that issue
-2. go to the scrum board and move the issue you are working on to "in progress"
+2. go to the scrum board and move the issue you are working on to "in progress" (if the issue does not exist on the scrum board, go to the issue on the issues page and add it in the "Projects" tab)
 2. every commit made to the new branch should mention the issues ID (#XX) and follow the The seven rules of a great Git commit message
 3. after an issue has been solved, merge the new branch with master. The pull request should: 
 * have the issue ID in the title
