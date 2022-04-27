@@ -57,6 +57,6 @@ For Windows: C:/Users/admin/AppData/Roaming/Godot/app_userdata/SMCE
 
 For Mac: ~/Library/Application Support/Godot/app_userdata/SMCE/mods
 
-For Linux: ~/.local/share/godot/app_userdata/SMCE/mod
+For Linux: ~/.local/share/godot/app_userdata/SMCE/mods/
 
 It is also important to run the sketch in DIT113-V22/group-02/arduino/smartcar directory, as it also contains the necessary config files for the mod to work correctly on the emulator.
