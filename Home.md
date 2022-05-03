@@ -30,10 +30,9 @@ Some rules regarding on how to use work on issues.
 * have the issue ID in the title
 * close the issue by selecting the issue in the "Development" tab
 * should reference the current sprint in the "Labels" tab
-* should move the issue to "to be verifed" in the "Projects" tab
 * should make sure the pull request is connected to the correct milestone in the "Milestone" tab
 * should add at least one person from the team as a reviewer to the "Reviewers" tab
-* move the issue on the kanban board to "To be verified"
+* move the issue on the Kanban board to "To be verified"
 
 5. if the pull request gets accepted, the reviewer should merge the branch and move the issue on the scrum board to "Done"
 
