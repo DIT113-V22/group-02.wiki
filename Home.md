@@ -13,7 +13,7 @@ Pocket Parking will use the cars sensors to detect collisions, detect occupied/u
 
 ## Major Milestones
 [Basic Car Control](https://github.com/DIT113-V22/group-02/wiki/1.-Basic-Car-Control)  
-[Advanced Car Control](https://github.com/DIT113-V22/group-02/wiki/2.-Advanced-Car-Control)  
+[Parking lot terrain](https://github.com/DIT113-V22/group-02/wiki/2.-Advanced-Car-Control)  
 [Android Application](https://github.com/DIT113-V22/group-02/wiki/3.-Android-Application)  
 [Advanced Parking Algorithms](https://github.com/DIT113-V22/group-02/wiki/4.-Advanced-Parking-Algorithms)  
 
