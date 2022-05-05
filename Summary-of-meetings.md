@@ -10,7 +10,7 @@ May 4th 2022 15:30-16:00 @Piazza (Shariq and Ahmed on Discord)
 - Create more issues tomorrow May 5th and assign everyone tasks. Maybe divide the group into two teams (mobile app and advanced parking)
 
 Sprint planning #3
-May 5th 2022 13:00-13:30 @Kuggen (Victor on Discord)
+May 5th 2022 13:00-14:00 @Kuggen (Victor on Discord)
 - Decision to create map for advanced parking in combination with odometers so automatic parking is enabled
 - Develop mobile application further with features such as camera view, joystick and parking button
 - New issues for sprint #3 created, labeled and assigned. Focus on max 2 issues per team member
