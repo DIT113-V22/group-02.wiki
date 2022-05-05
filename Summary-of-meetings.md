@@ -3,6 +3,8 @@
 Here write what type of meeting as title: (1) sprint planning, (2) sprint review, (3) sprint retrospective or (4) regular group meeting. Additionally write the time, date and location
 brief notes about what was said during the meeting
 
+***
+
 
 1st team meeting
 March 22nd 2022 @Jupiter
@@ -35,3 +37,4 @@ May 5th 2022 13:00-14:00 @Kuggen (Victor on Discord)
 - Decision to create map for advanced parking in combination with odometers so automatic parking is enabled
 - Develop mobile application further with features such as camera view, joystick and parking button
 - New issues for sprint #3 created, labeled and assigned. Focus on max 2 issues per team member
+***
