@@ -3,6 +3,10 @@
 Here write what type of meeting as title: (1) sprint planning, (2) sprint review, (3) sprint retrospective or (4) group discussion. Additionally write the time, date, location and attendance of group members
 brief notes about what was said during the meeting
 
+1st team meeting
+March 22nd 2022 @Jupiter
+- Team contract created and signed by every team member
+
 Group discussion
 May 4th 2022 15:30-16:00 @Piazza (Shariq and Ahmed on Discord)
 - Ideas for mobile application: camera, automatic parking button, connect to MQTT button, add more screens
