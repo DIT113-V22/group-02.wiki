@@ -17,6 +17,12 @@ March 28th 2022 @Kuggen 11:00-12:00
 - Start working on initial feature specification
 
 
+Sprint planning #2
+April 4th 2022 @Svea 229B 13:00-14:00
+- Create issues and assign each member a task
+- Write user stories and acceptance criteria for issues
+
+
 Group meeting
 May 4th 2022 15:30-16:00 @Piazza (Shariq and Ahmed on Discord)
 - Ideas for mobile application: camera, automatic parking button, connect to MQTT button, add more screens
