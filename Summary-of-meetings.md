@@ -6,6 +6,7 @@ brief notes about what was said during the meeting
 1st team meeting
 March 22nd 2022 @Jupiter
 - Team contract created and signed by every team member
+- Grading criteria analyzed in order for us to understand what is expected from us in the project
 
 Group discussion
 May 4th 2022 15:30-16:00 @Piazza (Shariq and Ahmed on Discord)
