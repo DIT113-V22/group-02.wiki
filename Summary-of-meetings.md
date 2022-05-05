@@ -27,6 +27,23 @@ April 4th 2022 @Svea 229B 13:00-14:00
 
 ***
 
+Sprint review #1
+April 22nd 2022 @Kuggen 13:00-14:00
+-
+-
+-
+
+***
+
+Sprint retrospective #1
+April 22nd 2022 @Kuggen 14:00-15:00
+- Too many issues created and assigned for first sprint. Focus on less issues next sprint. We can always add more when done.
+- Everyone needs to read up on GitHub so we're on the same page in regards to have to use the tool as required.
+- Make sure every issue has a user story and acceptance criteria according to INVEST.
+- Two major obstacles: (1) knowledge in tech we need to use and (2) we need to optimize our workflow process.
+
+***
+
 Group meeting
 May 4th 2022 15:30-16:00 @Piazza (Shariq and Ahmed on Discord)
 - Ideas for mobile application: camera, automatic parking button, connect to MQTT button, add more screens
