@@ -57,3 +57,12 @@ May 5th 2022 13:00-14:00 @Kuggen (Victor on Discord)
 - Decision to create map for advanced parking in combination with odometers so automatic parking is enabled
 - Develop mobile application further with features such as camera view, joystick and parking button
 - New issues for sprint #3 created, labeled and assigned. Focus on max 2 issues per team member
+
+***
+
+Sprint review #2
+May 7th 13:15 @Discord
+- Demo presentation
+- What features have we implemented since last sprint?: (1) remote smartcar navigation through mobile application, (2) Added 4 new sensors to the vehicle for the advanced parking algorithm, (3) Automatic straight parking feature & (4) Joystick added to the mobile application for easier steering 
+- Product backlog 
+
