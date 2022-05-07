@@ -29,9 +29,9 @@ April 4th 2022 @Svea 229B 13:00-14:00
 
 Sprint review #1
 April 22nd 2022 @Kuggen 13:00-14:00
-- <text here>
-- <text here>
-- <text here>
+- Basic obstacle avoidance implemented
+- Navigation features via Serial added
+- Modifications done on both vehicle and environment
 
 ***
 
