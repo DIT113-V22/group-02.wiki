@@ -61,9 +61,19 @@ May 5th 2022 13:00-14:00 @Kuggen (Victor on Discord)
 ***
 
 Sprint review #2
-May 7th 13:15 @Discord
+May 7th 13:15-13:45 @Discord
 - Demo presentation
 - What features have we implemented since last sprint?: (1) remote smartcar navigation through mobile application, (2) Added 4 new sensors to the vehicle for the advanced parking algorithm, (3) Automatic straight parking feature & (4) Joystick added to the mobile application for easier steering
 - GitHub actions implemented
 - Product backlog reviewed
 
+***
+
+Sprint retrospective #2
+May 7th 13:45-14:15 @Discord
+- Continuous development: improve work flow and focus on atomic tasks.
+- Pick up more pace - feels like we're currently behind our project goal.
+- We handled sprint #2 much better than sprint #1 in regards to our planned issues, coding, communicating etc.
+- Our reasoning behind creating the issues for this sprint #2 was more realistic with connection to the product.
+- Project vision became much clearer for the 2nd sprint and every team member knew what was expected from them.
+- Higher responsibility this sprint, probably because the project became more clearer.
