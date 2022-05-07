@@ -63,6 +63,7 @@ May 5th 2022 13:00-14:00 @Kuggen (Victor on Discord)
 Sprint review #2
 May 7th 13:15 @Discord
 - Demo presentation
-- What features have we implemented since last sprint?: (1) remote smartcar navigation through mobile application, (2) Added 4 new sensors to the vehicle for the advanced parking algorithm, (3) Automatic straight parking feature & (4) Joystick added to the mobile application for easier steering 
-- Product backlog 
+- What features have we implemented since last sprint?: (1) remote smartcar navigation through mobile application, (2) Added 4 new sensors to the vehicle for the advanced parking algorithm, (3) Automatic straight parking feature & (4) Joystick added to the mobile application for easier steering
+- GitHub actions implemented
+- Product backlog reviewed
 
