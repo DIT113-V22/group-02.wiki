@@ -103,5 +103,5 @@ Sprint planning #4
 May 21st 2022 14:00-14:30 @Discord
 - Do we have any key features we need to implement and focus on for last sprint#4 and if so, which ones?: (1) retrieve parking, (2) birds-eye view, (3) cruise control, (4)  
 - Create new issues for sprint#4 and assign each team member with max 1 issue because of time restrictions. We need to work on artifacts.
-- Sprint#4 ends May 28th (7 days from today, next Saturday).
+- Sprint#4 ends May 28th (7 days from today, next Saturday): ALL FEATURES NEED TO BE IMPLEMENTED MAY TUESDAY 24TH! DEMO SHOOT STARTS MAY 25TH.
 - Assign artifacts to team members.
