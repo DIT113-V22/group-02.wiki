@@ -95,7 +95,7 @@ May 21th 2022 XX:XX @Discord
 - What went bad sprint#3 and why?: (1) bad planning sprint#3
 - Pull Request review statistics: Armin 6, Shariq 5, Victor 5, Aditya 4, Umar 1 and Gabri 0
 - Any obstacles/conflicts we need to think about for next sprint?: (1) time limit sprint#4 only one week and (2) focus on document artifacts
-- Quick review and assignment of document artifacts that we need to submit June 4th.
+- Quick review and assignment of document artifacts that we need to submit June 4th: (1) Final group report done by the group June 2nd-4th, (2) Individual report own responsibility
 
 ***
 
