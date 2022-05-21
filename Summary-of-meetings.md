@@ -77,3 +77,31 @@ May 7th 13:45-14:15 @Discord
 - Our reasoning behind creating the issues for this sprint #2 was more realistic with connection to the product.
 - Project vision became much clearer for the 2nd sprint and every team member knew what was expected from them.
 - Higher responsibility this sprint, probably because the project became more clearer.
+
+***
+
+Sprint review #3
+May 21th 13:00- @Discord
+- What features have we implemented since last sprint?:
+- Did we achieve our goals for this sprint?:
+- Demo presentation:
+- Product backlog review and update:
+- Do we have any key features we need to implement and focus on for last sprint#4 and if so, which ones?
+
+***
+
+Sprint retrospective #3
+May 21th 2022 XX:XX @Discord
+- What went good sprint#2 and why?
+- What went bad sprint#2 and why?
+- Pull Requests review statistics:
+- Any obstacles/conflicts we need to think about for next sprint?
+- Quick review and assignment of document artifacts that we need to submit June 4th.
+
+***
+
+Sprint planning #4
+May 21th 2022 XX:XX @Discord
+- Create new issues for sprint#4 and assign each team member with max 1 issue because of time restrictions. We need to work on artifacts.
+- Sprint#4 ends May 28th (7 days from today, next Saturday).
+- Assign artifacts to team members.
