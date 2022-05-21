@@ -93,8 +93,8 @@ Sprint retrospective #3
 May 21th 2022 XX:XX @Discord
 - What went good sprint#3 and why?: (1) managed to implement our core idea - automatic parking, (2) quicker implementation of across system, (3) better understanding within the group about our product and the development process.
 - What went bad sprint#3 and why?: (1) bad planning sprint#3
-- Pull Request review statistics: 
-- Any obstacles/conflicts we need to think about for next sprint?
+- Pull Request review statistics: Armin 6, Shariq 5, Victor 5, Aditya 4, Umar 1 and Gabri 0
+- Any obstacles/conflicts we need to think about for next sprint?: (1) time limit sprint#4 only one week and (2) focus on document artifacts
 - Quick review and assignment of document artifacts that we need to submit June 4th.
 
 ***
