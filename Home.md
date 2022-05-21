@@ -9,7 +9,7 @@ Pocket Parking aims to lower driver accidents within parking lots by taking an a
 
 
 **How will Pocket Parking work?**  
-Pocket Parking will use the cars sensors to detect collisions, detect occupied/unoccupied parking spots, and detect paths to drive through in search of parking. It will detect presence of unguarded pedestrians and making decisions of how to keep distance to avoid harm to pedestrians.
+Pocket Parking will use the car's sensors to detect obstacles and avoid collisions, detect occupied/free parking spots, and detect paths in search of a parking space. The system will detect presence of pedestrians make decisions of how to keep distance to avoid harm to them.
 
 ## Major Milestones
 [Basic Car Control](https://github.com/DIT113-V22/group-02/wiki/1.-Basic-Car-Control)  
