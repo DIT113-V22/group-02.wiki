@@ -83,8 +83,8 @@ May 7th 13:45-14:15 @Discord
 Sprint review #3
 May 21st 13:00-13:30 @Discord
 - What features have we implemented since last sprint?: (1) automatic parking issues #46, #69 and #70, (2) data visualization issue #66 and (3) frontcam #67
-- Did we achieve our goals for this sprint?: 
-- Demo presentation:
+- Did we achieve our goals for this sprint?: Yes, 9/11 issues done.
+- Demo presentation
 - Product backlog review and update:
 - Do we have any key features we need to implement and focus on for last sprint#4 and if so, which ones?
 
