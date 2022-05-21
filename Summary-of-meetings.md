@@ -85,16 +85,15 @@ May 21st 13:00-13:30 @Discord
 - What features have we implemented since last sprint?: (1) automatic parking issues #46, #69 and #70, (2) data visualization issue #66 and (3) frontcam #67
 - Did we achieve our goals for this sprint?: Yes, 9/11 issues done.
 - Demo presentation
-- Product backlog review and update:
-- Do we have any key features we need to implement and focus on for last sprint#4 and if so, which ones?
+- Product backlog review and update.
 
 ***
 
 Sprint retrospective #3
 May 21th 2022 XX:XX @Discord
-- What went good sprint#2 and why?
-- What went bad sprint#2 and why?
-- Pull Requests review statistics:
+- What went good sprint#3 and why?: (1) managed to implement our core idea - automatic parking, (2) quicker implementation of across system, (3) better understanding within the group about our product and the development process.
+- What went bad sprint#3 and why?: (1) bad planning sprint#3
+- Pull Request review statistics: 
 - Any obstacles/conflicts we need to think about for next sprint?
 - Quick review and assignment of document artifacts that we need to submit June 4th.
 
@@ -102,6 +101,7 @@ May 21th 2022 XX:XX @Discord
 
 Sprint planning #4
 May 21th 2022 XX:XX @Discord
+- Do we have any key features we need to implement and focus on for last sprint#4 and if so, which ones?
 - Create new issues for sprint#4 and assign each team member with max 1 issue because of time restrictions. We need to work on artifacts.
 - Sprint#4 ends May 28th (7 days from today, next Saturday).
 - Assign artifacts to team members.
