@@ -2,8 +2,6 @@
 
 As a driver, I want to start my car so I can drive.
 
-https://user-images.githubusercontent.com/69906871/170051732-e64363c5-0a5a-4bc8-b0f4-399a8b3f24b6.mov
-
 As a driver, I want my car to stop so my car does not go further than where I want it to go. 
 
 As a driver, I want my car to be able to move backwards so I can make the car back into a parking spot when needed. 
