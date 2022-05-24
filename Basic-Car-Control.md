@@ -20,6 +20,8 @@ As a driver, I want my car to turn left and right so that I can drive my car to 
 
 As a driver, I want my car to have a functionality to regulate/increase to a particular speed so that I can control the car's motion.
 
-As a driver, I want my car to be able to stop upon sensing an obstacle at its front & back, so that I can avoid collisions.
+As a user, I want my car to be able to stop upon sensing an obstacle at its front, so that I can avoid collisions.
+
+![obsDetect](https://user-images.githubusercontent.com/69906871/170063288-b6a59afd-d4f4-462a-b576-166f63369355.gif)
 
 As a driver, I want the car in the emulator to be remodeled, so that it more closely aligns with normal car dimensions and therfore has a maneuverability more similar to normal cars
