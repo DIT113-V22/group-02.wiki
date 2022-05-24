@@ -7,7 +7,7 @@ As a driver, I want my car to stop so my car does not go further than where I wa
 As a driver, I want my car to be able to move backwards so I can make the car back into a parking spot when needed. 
 
 
-https://user-images.githubusercontent.com/69906871/170052847-140dace6-68f6-41cc-a1bb-52a7acdf77c3.mp4
+![](https://user-images.githubusercontent.com/69906871/170052847-140dace6-68f6-41cc-a1bb-52a7acdf77c3.mp4)
 
 
 
