@@ -1,7 +1,7 @@
 ### Template for documenting meetings:
 
 Here, write what type of meeting as title: (1) sprint planning, (2) sprint review, (3) sprint retrospective or (4) regular group meeting. Additionally write the time, date and location
-Brief notes about what was said during the meeting
+Brief notes about what was said during the meeting.
 
 ***
 
