@@ -2,8 +2,9 @@
 
 As a driver, I want to start my car so I can drive.
 
-![](https://user-images.githubusercontent.com/69906871/170051895-a2eb2954-e583-4f9d-8eb8-43777277e637.mov)
-
+<video width="320" height=240" control>
+    <source src="https://user-images.githubusercontent.com/69906871/170051895-a2eb2954-e583-4f9d-8eb8-43777277e637.mov" type="video/mp4")
+</video>
 
 As a driver, I want my car to stop so my car does not go further than where I want it to go. 
 
