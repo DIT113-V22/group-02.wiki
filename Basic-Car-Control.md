@@ -19,6 +19,8 @@ As a driver, I want my car to turn left and right so that I can drive my car to 
 
 As a driver, I want my car to have a functionality to regulate/increase to a particular speed so that I can control the car's motion.
 
+![regSpeed](https://user-images.githubusercontent.com/69906871/170274750-9707f71e-9cb6-4d4b-a66d-c07cc50f4aae.gif)
+
 As a user, I want my car to be able to stop upon sensing an obstacle at its front, so that I can avoid collisions.
 
 ![obsDetect](https://user-images.githubusercontent.com/69906871/170063288-b6a59afd-d4f4-462a-b576-166f63369355.gif)
