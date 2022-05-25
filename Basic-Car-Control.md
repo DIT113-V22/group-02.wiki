@@ -4,7 +4,7 @@ As a driver, I want to start my car so I can drive.
 
 As a driver, I want my car to stop so my car does not go further than where I want it to go. 
 
-### Move forward #21 ![forward](https://github.com/DIT113-V22/group-02/issues/19)
+### Move forward #21
 As a driver, I want the car to be able to drive forward.
 
 ![forward](https://user-images.githubusercontent.com/69906871/170062621-b89989ae-d54e-4a2f-a768-bba329377c4c.gif)
@@ -14,6 +14,7 @@ As a driver, I want my car to be able to move backwards so I can make the car ba
 
 ![back](https://user-images.githubusercontent.com/69906871/170062575-1f8e6f16-fc0b-4dd5-94a4-beab27bf790b.gif)
 
+### Turning vehicle #18
 As a driver, I want my car to turn left and right so that I can drive my car to the left and right.
 
 ![left_1](https://user-images.githubusercontent.com/69906871/170059812-9da569e8-187a-4989-9d8e-cbda78bf2c06.gif)
