@@ -2,7 +2,11 @@
 
 As a Driver, I want to make sure the car can avoid all forms of collision from all directions, so that the car does not get damaged
 
-![test](https://imgur.com/O5lLwrO)
+![test](https://user-images.githubusercontent.com/69906871/170251103-d0c41ed9-b3dc-4189-9238-bad996674dd8.mp4
+)
+
+https://user-images.githubusercontent.com/69906871/170251103-d0c41ed9-b3dc-4189-9238-bad996674dd8.mp4
+
 
 
 As a Driver, I want to be able to park the car with a button using the app, so that I can automatically park the car  
