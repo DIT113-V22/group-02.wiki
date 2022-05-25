@@ -7,5 +7,7 @@ As a Driver, I want the car in the emulator to have additional sensors, so that 
 ### Straight Parking in Parking Space #47
 As a Driver, I want the car to be able to automatically park inside a parking space that is next to it, so that I can be sure that the car is parked.
 
+![autoPark](https://user-images.githubusercontent.com/69906871/170255970-2403d0dc-b14f-43de-9c8d-53be160cc2cc.gif)
+
 ### Retrieve car from parking #48
 As a Driver, I want to be able to retrieve the car, and make it return to the entrance of the lot, from its original parking spot, with a button using the app, so that I don't need to find the car myself and take it out.
