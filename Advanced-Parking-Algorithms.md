@@ -7,7 +7,8 @@ As a Driver, I want the car in the emulator to have additional sensors, so that 
 ### Straight Parking in Parking Space #47
 As a Driver, I want the car to be able to automatically park inside a parking space that is next to it, so that I can be sure that the car is parked.
 
-![retrieveCar_AdobeCreativeCloudExpress](https://user-images.githubusercontent.com/69906871/170256745-2e848d8f-5f99-498d-ae12-db999f0043e5.gif)
+![retrieveCar_AdobeCreativeCloudExpress (1)](https://user-images.githubusercontent.com/69906871/170257082-e0ea3160-70a0-463e-9735-b1153e2329d4.gif)
+
 
 ### Retrieve car from parking #48
 As a Driver, I want to be able to retrieve the car, and make it return to the entrance of the lot, from its original parking spot, with a button using the app, so that I don't need to find the car myself and take it out.
