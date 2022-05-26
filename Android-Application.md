@@ -7,7 +7,7 @@ As a user, I want to be able to steer the car right by pressing the right button
 As a user, I want to be able to stop the car by pressing the stop button.
 As a user, I want to be able to control the car using a joystick through the android application. 
 
-### Add navigation screen in application #32
+### Add navigation screen in application #32 [#32](https://github.com/DIT113-V22/group-02/pull/115)
 As a driver, I want to be able to steer the vehicle right and left so that I can manually avoid obstacles
 
 ### Forward button #26
