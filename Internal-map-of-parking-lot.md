@@ -13,4 +13,5 @@ As a driver, I want the terrain expanded, so that I can properly take advantage 
 
 As a driver, I want the spawn location changed, so that the mapping can better utilize the terrain
 
-![driveForward](https://user-images.githubusercontent.com/69906871/170437466-8b27d83b-60d9-4110-aa18-b5f5fafbb265.gif)
+![spawnLocation](https://user-images.githubusercontent.com/69906871/170437569-5d934fc4-479c-413f-b084-c3012beec894.gif)
+
