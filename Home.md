@@ -12,10 +12,11 @@ Pocket Parking aims to lower driver accidents within parking lots by taking an a
 Pocket Parking will use the car's sensors to detect obstacles and avoid collisions, detect occupied/free parking spots, and detect paths in search of a parking space. The system will detect presence of pedestrians make decisions of how to keep distance to avoid harm to them.
 
 ## Major Milestones
+[Internal Map of Parking Lot](https://github.com/DIT113-V22/group-02/wiki/Internal-map-of-parking-lot)
 [Basic Car Control](https://github.com/DIT113-V22/group-02/wiki/1.-Basic-Car-Control)  
 [Parking lot terrain](https://github.com/DIT113-V22/group-02/wiki/2.-Advanced-Car-Control)  
 [Android Application](https://github.com/DIT113-V22/group-02/wiki/3.-Android-Application)  
-[Advanced Parking Algorithms](https://github.com/DIT113-V22/group-02/wiki/4.-Advanced-Parking-Algorithms)
+[Advanced Parking Algorithms](https://github.com/DIT113-V22/group-02/wiki/4.-Advanced-Parking-Algorithms)  
 [Internal Map of Parking Lot](https://github.com/DIT113-V22/group-02/wiki/Internal-map-of-parking-lot)
 
 ## Github issue workflow
