@@ -18,8 +18,9 @@ As a driver, I want my car to be able to move backwards so I can make the car ba
 ### Turning vehicle #18
 As a driver, I want my car to turn left and right so that I can drive my car to the left and right.
 
-![left_1](https://user-images.githubusercontent.com/69906871/170059812-9da569e8-187a-4989-9d8e-cbda78bf2c06.gif)
-![right_1](https://user-images.githubusercontent.com/69906871/170059827-fbf10aa6-88e9-41aa-b3d6-b08ca01f599a.gif)
+![turnLeft](https://user-images.githubusercontent.com/69906871/170502372-203246f5-fd79-46d0-afa2-3b29aeb7ca93.gif)
+![turnRight](https://user-images.githubusercontent.com/69906871/170502391-a169ef72-89c8-45c2-8a41-32d5d8782c69.gif)
+
 
 ### Changing speed #17
 As a driver, I want my car to have a functionality to regulate/increase to a particular speed so that I can control the car's motion.
