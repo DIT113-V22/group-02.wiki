@@ -10,10 +10,10 @@ As a driver, I want to car to automatically park itself after it has found a par
 
 ![driveAndPark](https://user-images.githubusercontent.com/69906871/170500075-282a990b-7333-4d32-8bc3-e582457882ac.gif)
 
-As a driver, I want the terrain expanded, so that I can properly take advantage of the automatic driving with the map
-
 ### Change spawn location #81
 As a driver, I want the spawn location changed, so that the mapping can better utilize the terrain
 
 ![spawnLocation](https://user-images.githubusercontent.com/69906871/170438017-219fb7b4-699a-41be-80bf-aa27fc40abff.gif)
 
+### Terrain changes to accomodate mapping #84
+As a driver, I want the terrain expanded, so that I can properly take advantage of the automatic driving with the map
