@@ -16,7 +16,6 @@ Pocket Parking will use the car's sensors to detect obstacles and avoid collisio
 [Parking lot terrain](https://github.com/DIT113-V22/group-02/wiki/2.-Advanced-Car-Control)  
 [Android Application](https://github.com/DIT113-V22/group-02/wiki/3.-Android-Application)  
 [Advanced Parking Algorithms](https://github.com/DIT113-V22/group-02/wiki/4.-Advanced-Parking-Algorithms)
-
 [Internal Map of Parking Lot](https://github.com/DIT113-V22/group-02/wiki/Internal-map-of-parking-lot)
 
 ## Github issue workflow
