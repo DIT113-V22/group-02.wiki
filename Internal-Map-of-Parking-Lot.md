@@ -6,9 +6,7 @@ As a driver, I want the car to be able to drive forward using an internal map of
 
 As a driver, I want to car to automatically park itself after it has found a parking spot, so that I don't have to park myself
 
-![park_AdobeCreativeCloudExpress](https://user-images.githubusercontent.com/69906871/170261730-92cb0f00-2ac0-48c0-b8ac-0193b3eaffe6.gif)
-
-![autoPark](https://user-images.githubusercontent.com/69906871/170500075-282a990b-7333-4d32-8bc3-e582457882ac.gif)
+![driveAndPark](https://user-images.githubusercontent.com/69906871/170500075-282a990b-7333-4d32-8bc3-e582457882ac.gif)
 
 As a driver, I want the terrain expanded, so that I can properly take advantage of the automatic driving with the map
 
