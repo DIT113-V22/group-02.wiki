@@ -30,4 +30,5 @@ As a driver, I want my car to have a functionality to regulate/increase to a par
 ### Basic obstacle avoidance #16
 As a user, I want my car to be able to stop upon sensing an obstacle at its front, so that I can avoid collisions.
 
-![obsDetect](https://user-images.githubusercontent.com/69906871/170063288-b6a59afd-d4f4-462a-b576-166f63369355.gif)
+![obsDetect](https://user-images.githubusercontent.com/69906871/170502829-756458c5-7383-4c0d-bf7b-e1bad3cd057d.gif)
+
