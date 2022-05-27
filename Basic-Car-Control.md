@@ -1,6 +1,6 @@
 ## Requirements
 
-### Remodel car #15
+### Remodel car [#15](https://github.com/DIT113-V22/group-02/issues/21)
 As a driver, I want the car in the emulator to be remodeled, so that it more closely aligns with normal car dimensions and therefor has a maneuverability more similar to normal cars
 
 As a driver, I want my car to stop so my car does not go further than where I want it to go. 
