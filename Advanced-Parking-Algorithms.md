@@ -12,4 +12,5 @@ As a Driver, I want the car to be able to automatically park inside a parking sp
 ### Retrieve car from parking #48
 As a Driver, I want to be able to retrieve the car, and make it return to the entrance of the lot, from its original parking spot, with a button using the app, so that I don't need to find the car myself and take it out.
 
-![retrieveCar_AdobeCreativeCloudExpress (1)](https://user-images.githubusercontent.com/69906871/170257082-e0ea3160-70a0-463e-9735-b1153e2329d4.gif)
+![retrieve](https://user-images.githubusercontent.com/69906871/170667450-18035010-3ac5-476d-af44-b213133f8544.gif)
+
