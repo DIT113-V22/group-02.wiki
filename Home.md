@@ -101,6 +101,6 @@ If the car has parked itself with the use of the parking button, The graphics sh
 Note: The joystick and cruise control features are disabled the retrieval process.
 
 ### Camera
-The camera starts out displaying the very front of the car, with the press of the camera switch button, you can instead display 360 degrees around the car.
+The camera starts out displaying the very front of the car, with the press of the camera switch button, you can instead display 360 degrees around the car.   
 <img width="101" alt="SwitchCamera" src="https://user-images.githubusercontent.com/69906871/170676077-b561d42d-3882-49ae-bbdb-ac38559d86e2.png">
 
