@@ -65,3 +65,34 @@ For Mac: ~/Library/Application Support/Godot/app_userdata/SMCE/mods
 For Linux: ~/.local/share/godot/app_userdata/SMCE/mods/
 
 It is also important to run the sketch in DIT113-V22/group-02/arduino/smartcar directory, as it also contains the necessary config files for the mod to work correctly on the emulator.
+
+## User manual
+
+Joystick:
+
+The joystick can be used to control: 
+the cars speed by moving the joystick up and down
+the cars direction by moving the joystick left and right
+
+Cruise control:
+By moving the cruise control wheel up and down you can set the speed the of the car to the displayed number.
+
+Parking button:
+By having the car in the parking lot terrain and roughly in the area in which it spawns, you can press the parking button and have the car automatically scan for an empty parking spot, drive up to said parking spot and finally park. 
+
+Note: The joystick and cruise control features are disabled the parking process. 
+
+Currently the car starts scanning from the top left corner to the bottom right corner which means it will always pick the same spot to park itself in. If you want to change the place the car parks you would need to open smartcar.ino and manually change the appropriate parking spot from "Unoccupied" to "Occupied".
+
+<img width="1632" alt="ParkingLot" src="https://user-images.githubusercontent.com/69906871/170673183-ad41b49f-cbf0-4f75-bbf2-732dcb0ac69c.png">
+
+<img width="685" alt="Map" src="https://user-images.githubusercontent.com/69906871/170672742-43ce980f-a722-41ed-855d-b164ea811171.png">
+
+
+Retrieve button:
+If the car has parked itself with the use of the parking button, The graphics should change to a new button. If pressed, this button will cause the car to drive itself back to the starting location. 
+
+Note: The joystick and cruise control features are disabled the retrieval process.
+
+Camera:
+The camera starts out displaying the very front of the car, with the press of the camera switch button, you can instead display 360 degrees around the car.
