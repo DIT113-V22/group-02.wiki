@@ -101,3 +101,5 @@ Note: The joystick and cruise control features are disabled the retrieval proces
 
 ### Camera
 The camera starts out displaying the very front of the car, with the press of the camera switch button, you can instead display 360 degrees around the car.
+<img width="101" alt="Skärmavbild 2022-05-27 kl  11 42 06" src="https://user-images.githubusercontent.com/69906871/170674874-e6345a97-e6ab-45fa-8bd9-23184b4f54f0.png">
+
