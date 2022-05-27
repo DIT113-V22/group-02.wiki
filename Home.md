@@ -69,14 +69,20 @@ It is also important to run the sketch in DIT113-V22/group-02/arduino/smartcar d
 ## User manual
 
 ### Joystick
+<img width="184" alt="Joy" src="https://user-images.githubusercontent.com/69906871/170674758-fa7e6c62-c7bf-4719-a5ad-e5f6df872a45.png">
+
 The joystick can be used to control: 
 the cars speed by moving the joystick up and down
 the cars direction by moving the joystick left and right
 
 ### Cruise control
+<img width="77" alt="Cruise" src="https://user-images.githubusercontent.com/69906871/170674786-509b1f76-7c62-4f6e-9a33-ac012269365a.png">
+
 By moving the cruise control wheel up and down you can set the speed the of the car to the displayed number.
 
 ### Parking button
+<img width="134" alt="P" src="https://user-images.githubusercontent.com/69906871/170674711-532cbe1b-5b2c-48ad-8032-ff1a7432b41c.png">
+
 By having the car in the parking lot terrain and roughly in the area in which it spawns, you can press the parking button and have the car automatically scan for an empty parking spot, drive up to said parking spot and finally park. 
 
 Note: The joystick and cruise control features are disabled the parking process. 
