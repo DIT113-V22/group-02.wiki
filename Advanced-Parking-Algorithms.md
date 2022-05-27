@@ -1,4 +1,4 @@
-## Requirements:
+## Requirements
 
 ### Additional Sensitivity in Car #50
 As a Driver, I want the car in the emulator to have additional sensors, so that the car can better sense objects around it and therefore improve its parking algorithm
