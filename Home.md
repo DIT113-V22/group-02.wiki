@@ -75,6 +75,7 @@ It is also important to run the sketch in DIT113-V22/group-02/arduino/smartcar d
 The joystick can be used to control: 
 the cars speed by moving the joystick up and down
 the cars direction by moving the joystick left and right
+## Data Visualization ##   
 
 ### Cruise control
 <img width="77" alt="Cruise" src="https://user-images.githubusercontent.com/69906871/170674786-509b1f76-7c62-4f6e-9a33-ac012269365a.png">
