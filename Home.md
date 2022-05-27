@@ -66,7 +66,7 @@ For Linux: ~/.local/share/godot/app_userdata/SMCE/mods/
 
 It is also important to run the sketch in DIT113-V22/group-02/arduino/smartcar directory, as it also contains the necessary config files for the mod to work correctly on the emulator.
 
-## User manual
+# User manual
 <img width="380" alt="WholeApp" src="https://user-images.githubusercontent.com/69906871/170676294-d5620f4c-47f5-4f71-a5b0-f79466a10101.png">
 
 ### Joystick
