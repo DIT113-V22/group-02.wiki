@@ -76,6 +76,7 @@ The joystick can be used to control:
 the cars speed by moving the joystick up and down
 the cars direction by moving the joystick left and right
 ## Data Visualization ##   
+The two squares below the camera image are the Data Visualization, the left heads up display  show the speed that the car driving on, the write one shows the distance the the car has travled.  
 
 ### Cruise control
 <img width="77" alt="Cruise" src="https://user-images.githubusercontent.com/69906871/170674786-509b1f76-7c62-4f6e-9a33-ac012269365a.png">
