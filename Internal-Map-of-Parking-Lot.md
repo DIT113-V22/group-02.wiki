@@ -6,7 +6,7 @@ As a driver, I want the spawn location changed, so that the mapping can better u
 
 ![spawnLocation](https://user-images.githubusercontent.com/69906871/170438017-219fb7b4-699a-41be-80bf-aa27fc40abff.gif)
 
-### Basic mapping and drive foward #69
+### Basic mapping and drive forward #69
 As a driver, I want the car to be able to drive forward using an internal map of the parking lot, so that I don't have to find a parking spot and do the driving myself
 
 ![driveForward](https://user-images.githubusercontent.com/69906871/170260523-11124bca-8dd5-4c75-9516-3af6d865e224.gif)
