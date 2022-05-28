@@ -86,7 +86,7 @@ By moving the cruise control wheel up and down you can set the speed the of the 
 ### Parking button
 <img width="134" alt="P" src="https://user-images.githubusercontent.com/69906871/170674711-532cbe1b-5b2c-48ad-8032-ff1a7432b41c.png">
 
-By having the car in the parking lot terrain and roughly in the area in which it spawns, you can press the parking button and have the car automatically scan for an empty parking spot, drive up to said parking spot and finally park. 
+By having the car in the parking lot terrain and roughly in the area in which it spawns, you can press the parking button and have the car automatically scan for an empty parking spot, drive up to said parking spot and then park. 
 
 Note: The joystick and cruise control features are disabled the parking process. 
 
