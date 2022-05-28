@@ -67,7 +67,7 @@ For Linux: ~/.local/share/godot/app_userdata/SMCE/mods/
 It is also important to run the sketch in DIT113-V22/group-02/arduino/smartcar directory, as it also contains the necessary config files for the mod to work correctly on the emulator.
 
 # User manual
-<img width="380" alt="Skärmavbild 2022-05-28 kl  13 45 01" src="https://user-images.githubusercontent.com/69906871/170824121-f5f7fdf1-1c5b-4eeb-ae4e-b870fd99a7c5.png">
+<img width="319" alt="App" src="https://user-images.githubusercontent.com/69906871/170824784-bbf2287e-c3fb-422d-99cd-6395d65f283f.png">
 
 ### Joystick
 <img width="184" alt="Joy" src="https://user-images.githubusercontent.com/69906871/170674758-fa7e6c62-c7bf-4719-a5ad-e5f6df872a45.png">
@@ -93,6 +93,8 @@ Note: The joystick and cruise control features are disabled the parking process.
 <img width="1632" alt="ParkingLot" src="https://user-images.githubusercontent.com/69906871/170673183-ad41b49f-cbf0-4f75-bbf2-732dcb0ac69c.png">
 
 ### Retrieve button
+<img width="106" alt="R" src="https://user-images.githubusercontent.com/69906871/170824790-2e58369f-b4e5-4287-9982-6a9508465013.png">
+
 If the car has parked itself with the use of the parking button, The graphics should change to a new button. If pressed, this button will cause the car to drive itself back to the starting location. 
 
 Note: The joystick and cruise control features are disabled the retrieval process.
