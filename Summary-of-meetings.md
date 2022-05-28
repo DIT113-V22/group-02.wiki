@@ -104,3 +104,26 @@ May 21st 2022 14:00-14:30 @Discord
 - Create new issues for sprint#4 and assign each team member with max 1 issue because of time restrictions. We need to work on artifacts.
 - Sprint#4 ends May 28th (7 days from today, next Saturday): ALL FEATURES NEED TO BE IMPLEMENTED MAY TUESDAY 24TH! DEMO SHOOT STARTS MAY 25TH.
 - Assign artifacts to team members.
+
+***
+
+Sprint review #4
+May 28th 13:00-13:15 @Discord
+- What features have we implemented since last sprint?: (1) birds-eye view cam, (2) "R" retrieve feature and (3) cruise control 
+- Did we achieve our goals for this sprint?: Yes, we managed to implement all planned features for this sprint! We also managed to finish on time in order to thoroughly and manually test the system.
+- Demo presentation
+
+***
+
+Sprint retrospective #4
+May 28th 2022 13:15-13:30 @Discord
+- What went good sprint#4 and why?: (1) quicker implementation of across system, (2) we held the time plan even if we started shooting the demo video one day later, (3) a lot of documentation was also done this week to wrap the project up, (4) our final product meets the vision we had from the start, (5) everyone made proper/better code reviewing
+- What went bad sprint#4 and why?: (1) last minute fixes not optimal
+- Post-mortem what would you do differently?:
+(1) Proper planning before pushing any commits
+(2) Document short strategy for distribution of issues, reviews etc.
+(3) Implement more features (reasons: new tech, emulator, MQTT, Android)
+(4) Decide on a work methodology from start (is there a better methodology approach)
+(5) Less is more - focus on 1-2 issues each sprint instead of having to many (point 1 or 2)
+(6) Better feature prioritization, more parking algorithm and map
+(7) Better code structure and design documentation
