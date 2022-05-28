@@ -67,7 +67,7 @@ For Linux: ~/.local/share/godot/app_userdata/SMCE/mods/
 It is also important to run the sketch in DIT113-V22/group-02/arduino/smartcar directory, as it also contains the necessary config files for the mod to work correctly on the emulator.
 
 # User manual
-<img width="380" alt="WholeApp" src="https://user-images.githubusercontent.com/69906871/170676294-d5620f4c-47f5-4f71-a5b0-f79466a10101.png">
+<img width="380" alt="Skärmavbild 2022-05-28 kl  13 45 01" src="https://user-images.githubusercontent.com/69906871/170824121-f5f7fdf1-1c5b-4eeb-ae4e-b870fd99a7c5.png">
 
 ### Joystick
 <img width="184" alt="Joy" src="https://user-images.githubusercontent.com/69906871/170674758-fa7e6c62-c7bf-4719-a5ad-e5f6df872a45.png">
@@ -79,7 +79,7 @@ the cars direction by moving the joystick left and right
 The two squares below the camera image are the Data Visualization, the left heads up display  show the speed that the car driving on, the write one shows the distance the the car has travled.  
 
 ### Cruise control
-<img width="77" alt="Cruise" src="https://user-images.githubusercontent.com/69906871/170674786-509b1f76-7c62-4f6e-9a33-ac012269365a.png">
+<img width="77" alt="Skärmavbild 2022-05-28 kl  13 45 19" src="https://user-images.githubusercontent.com/69906871/170824126-4161e8c9-37de-43a1-af6b-0304f4f61537.png">
 
 By moving the cruise control wheel up and down you can set the speed the of the car to the displayed number.
 
