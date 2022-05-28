@@ -107,4 +107,4 @@ The camera starts out displaying the very front of the car, with the press of th
 
 <img width="296" alt="Data" src="https://user-images.githubusercontent.com/69906871/170824846-ea41554b-843a-4b6f-9ca7-23a7cc46433d.png">
 
-This area of the app shows the cars current speed and Distance to frontal objects
+This area of the app shows the cars current speed and Distance to frontal objects. The Speedometer does not update itself during automatic parking and retrieval.
