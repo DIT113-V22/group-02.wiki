@@ -90,12 +90,7 @@ By having the car in the parking lot terrain and roughly in the area in which it
 
 Note: The joystick and cruise control features are disabled the parking process. 
 
-Currently the car starts scanning from the top left corner to the bottom right corner which means it will always pick the same spot to park itself in. If you want to change the place the car parks you would need to open smartcar.ino and manually change the top left Unoccupied parking spot from "Unoccupied" to "Occupied".
-
 <img width="1632" alt="ParkingLot" src="https://user-images.githubusercontent.com/69906871/170673183-ad41b49f-cbf0-4f75-bbf2-732dcb0ac69c.png">
-
-<img width="685" alt="Map" src="https://user-images.githubusercontent.com/69906871/170672742-43ce980f-a722-41ed-855d-b164ea811171.png">
-
 
 ### Retrieve button
 If the car has parked itself with the use of the parking button, The graphics should change to a new button. If pressed, this button will cause the car to drive itself back to the starting location. 
