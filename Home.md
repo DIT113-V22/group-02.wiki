@@ -103,3 +103,8 @@ Note: The joystick and cruise control features are disabled the retrieval proces
 The camera starts out displaying the very front of the car, with the press of the camera switch button, you can instead display 360 degrees around the car.   
 <img width="101" alt="SwitchCamera" src="https://user-images.githubusercontent.com/69906871/170676077-b561d42d-3882-49ae-bbdb-ac38559d86e2.png">
 
+### Speedometer and Distance-2-Object
+
+<img width="296" alt="Data" src="https://user-images.githubusercontent.com/69906871/170824846-ea41554b-843a-4b6f-9ca7-23a7cc46433d.png">
+
+This area of the app shows the cars current speed and Distance to frontal objects
