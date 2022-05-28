@@ -84,20 +84,17 @@ The two squares below the camera image are the Data Visualization, the left head
 By moving the cruise control wheel up and down you can set the speed the of the car to the displayed number.
 
 ### Parking button
+<img width="1632" alt="ParkingLot" src="https://user-images.githubusercontent.com/69906871/170673183-ad41b49f-cbf0-4f75-bbf2-732dcb0ac69c.png">
 <img width="134" alt="P" src="https://user-images.githubusercontent.com/69906871/170674711-532cbe1b-5b2c-48ad-8032-ff1a7432b41c.png">
 
 By having the car in the parking lot terrain and roughly in the area in which it spawns, you can press the parking button and have the car automatically scan for an empty parking spot, drive up to said parking spot and then park. 
-
-Note: The joystick and cruise control features are disabled the parking process. 
-
-<img width="1632" alt="ParkingLot" src="https://user-images.githubusercontent.com/69906871/170673183-ad41b49f-cbf0-4f75-bbf2-732dcb0ac69c.png">
 
 ### Retrieve button
 <img width="106" alt="R" src="https://user-images.githubusercontent.com/69906871/170824790-2e58369f-b4e5-4287-9982-6a9508465013.png">
 
 If the car has parked itself with the use of the parking button, The graphics should change to a new button. If pressed, this button will cause the car to drive itself back to the starting location. 
 
-Note: The joystick and cruise control features are disabled the retrieval process.
+Note: The joystick and cruise control features are disabled the parking and retrieval process.
 
 ### Camera
 The camera starts out displaying the very front of the car, with the press of the camera switch button, you can instead display 360 degrees around the car.   
